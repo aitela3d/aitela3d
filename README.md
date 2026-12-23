@@ -46,7 +46,7 @@ For the apps I come up with the idea, write the spec and make the product decisi
       <p><b><a href="https://github.com/aitela3d/video-preset-agent">Video Preset Agent</a></b><br>Turns a one-line idea into a prompt for Seedance, Kling or Wan. A separate critic sends weak prompts back.</p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/aitela3d/flux-dual-pipeline-eye-fix"><img src="images/flux-eye-detailer.jpg" alt="Diagram of the two passes of the workflow"></a>
+      <a href="https://github.com/aitela3d/flux-dual-pipeline-eye-fix"><img src="images/flux-eye-detailer.jpg" alt="An eye before and after the workflow"></a>
       <p><b><a href="https://github.com/aitela3d/flux-dual-pipeline-eye-fix">Flux Eye Detailer</a></b><br>ComfyUI workflow that repairs eyes in AI portraits and leaves the rest of the picture alone.</p>
     </td>
   </tr>
