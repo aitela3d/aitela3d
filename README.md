@@ -28,7 +28,7 @@ For the apps I come up with the idea, write the spec and make the product decisi
     <td width="50%" valign="top">
       <a href="https://github.com/aitela3d/facet"><img src="images/facet.jpg" alt="Statistics in Facet"></a>
       <p><b><a href="https://github.com/aitela3d/facet">Facet</a></b><br>Speedcubing timer and trainer: 119 formulas, each checked against a cube model.</p>
-      <p><a href="https://aitela3d.github.io/facet/">Open in the browser</a></p>
+      <p><a href="https://github.com/aitela3d/facet#install">Mac</a> · <a href="https://aitela3d.github.io/facet/">iPhone</a></p>
     </td>
   </tr>
 </table>
