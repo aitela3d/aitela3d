@@ -36,6 +36,11 @@ For the apps I come up with the idea, write the spec and make the product decisi
       <p><b><a href="https://github.com/aitela3d/keeper-game">Keeper</a></b><br>A calm game about an old lighthouse in the ocean, made with Godot in under 24 hours. <a href="https://github.com/aitela3d/keeper-game/releases/latest">Mac</a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <p><b><a href="https://github.com/aitela3d/tally">Tally</a></b><br>Habits, to-dos and goals with streaks that cannot be cheated. English and Russian. <a href="https://github.com/aitela3d/tally/releases/latest">Mac</a> · <a href="https://aitela3d.github.io/tally/">iPhone</a></p>
+    </td>
+  </tr>
 </table>
 
 ## AI pipelines and experiments
