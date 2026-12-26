@@ -38,7 +38,7 @@ For the apps I come up with the idea, write the spec and make the product decisi
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <p><b><a href="https://github.com/aitela3d/tally">Tally</a></b><br>Habits, to-dos and goals with streaks that cannot be cheated. English and Russian. <a href="https://github.com/aitela3d/tally/releases/latest">Mac</a> · <a href="https://aitela3d.github.io/tally/">iPhone</a></p>
+      <p><b><a href="https://github.com/aitela3d/tally">Tally</a></b><br>Habits, to-dos and goals, with streaks that do not let you edit the past. English and Russian. <a href="https://github.com/aitela3d/tally/releases/latest">Mac</a> · <a href="https://aitela3d.github.io/tally/">iPhone</a></p>
     </td>
   </tr>
 </table>
