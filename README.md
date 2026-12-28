@@ -49,7 +49,7 @@ For the apps I come up with the idea, write the spec and make the product decisi
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/aitela3d/snow-globe-effect"><img src="images/snow-globe.jpg" alt="The same person in a snow globe before and after the fix"></a>
-      <p><b><a href="https://github.com/aitela3d/snow-globe-effect">Snow Globe</a></b><br>Photo-to-video effect tested on 52 synthetic photos. The first version passed 41, the second fixed the other 11.</p>
+      <p><b><a href="https://github.com/aitela3d/snow-globe-effect">Snow Globe</a></b><br>Photo-to-video effect tested on 52 synthetic photos. The first version passed 41, the second fixed 9 of the other 11.</p>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/aitela3d/video-preset-agent"><img src="images/video-preset-agent.jpg" alt="The critic scores two rounds of a prompt"></a>
